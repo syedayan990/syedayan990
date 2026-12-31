@@ -1,17 +1,13 @@
 <div align="center">
 
-<img src="./header.svg" alt="Syed Ayan Husain - Full Stack Developer" width="100%" />
+<img src="./header.svg" alt="Syed Ayan Husain - Software Developer" width="100%" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-ayan-husain-00a2443a4/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://syed-ayan-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/syed-ayan-husain-00a2443a4/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Syed__Ayan__90-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Syed_Ayan_90/)
-[![GitHub](https://img.shields.io/badge/GitHub-syedayan990-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/syedayan990)
-![Profile Views](https://komarev.com/ghpvc/?username=syedayan990&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS)
-
-<br/>
-
-*Building practical, scalable web applications — and sharpening my problem-solving through DSA.*
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayanhusain903@gmail.com)
 
 </div>
 
@@ -19,120 +15,83 @@
 
 ## 👨‍💻 About Me
 
-I am a B.Tech (ECE) student at **JIIT Noida** who enjoys turning ideas into working products. I focus on writing clean code, understanding fundamentals deeply, and learning by building real projects.
+I am a final-year **B.Tech (ECE)** student at **JIIT Noida**. I build backend systems in **Java and Spring Boot**, and AI agents with security built in.
 
-- 🔭 **Working on** — Full stack web apps, AI-powered apps with Spring AI, and DSA
-- 🌱 **Learning** — Backend development, System Design, Machine Learning
-- 🚀 **Interested in** — Software Engineering, Backend Systems, Open Source
-- 🤝 **Open to** — Collaborating on open-source, full-stack and developer-focused projects
-- 💬 **Ask me about** — C++, Java, JavaScript, MERN Stack, DSA, Git/GitHub
-
-<img src="./divider.svg" width="100%" alt="" />
-
-## 🛠 Tech Stack
-
-<table align="center">
-  <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=c,cpp,java,js,py&perline=8" alt="Languages" /></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,react,redux,tailwind,bootstrap&perline=8" alt="Frontend" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,spring,maven&perline=8" alt="Backend" /></td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=8" alt="Databases" /></td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,vercel&perline=8" alt="Tools" /></td>
-  </tr>
-  <tr>
-    <td><b>Exploring (AI/ML)</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,numpy,pandas,tensorflow&perline=8" alt="AI/ML" /></td>
-  </tr>
-</table>
+- 🔭 **Focus:** Microservices, API gateways, event-driven systems and AI agents
+- 💼 **Experience:** Machine Learning Intern at Uptriks Services Pvt. Ltd.
+- 🤝 **Open to:** Software Development Engineer and Forward Deployed Engineer roles
+- 💬 **Ask me about:** Java, Spring Boot, Kafka, Redis, RAG, DSA and the MERN stack
 
 <img src="./divider.svg" width="100%" alt="" />
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 [Airbnb Clone](https://github.com/syedayan990/Airbnb-Clone)
-An Airbnb-style property listing web app with server-rendered pages.
+### 🛡️ [FluxGateShield](https://github.com/syedayan990/FluxGateShield)
+**Multi-tenant API Gateway (Microservices)**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+- Kafka-based config sync: route updates in about **170 ms**, down from up to 60 s
+- Shared Redis rate limiting and idempotency keys
+- **254** unit tests passing
 
-<sub>Also see: [Airbnb-Clone-mongoDB](https://github.com/syedayan990/Airbnb-Clone-mongoDB)</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### ✅ [Todo Application](https://github.com/syedayan990/Todo-Application)
-A full stack task manager built on the MERN stack.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [Robotis](https://github.com/syedayan990/Robotis)
-An autonomous navigation robotic car, programmed in C++.
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Robotics](https://img.shields.io/badge/Robotics-FF6F00?style=flat-square&logo=probot&logoColor=white)
+`Java` `Spring Boot` `Kafka` `Redis` `MySQL` `MongoDB` `Docker` `NGINX`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [Data Structures & Algorithms](https://github.com/syedayan990/Data-Structure-Algorithms)
-My DSA practice — problems and solutions in C++.
+### 🤖 [CodeSentinel AI](https://github.com/syedayan990/CodeSentinel-AI)
+**Secure AI Code Reviewer for GitHub**
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)
+- RAG answers with file-and-line citations
+- Read-only tools, with human approval for every GitHub write
+- Prompt-injection guards, secret masking and an encrypted token vault
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### ☕ [Java Learning Repository](https://github.com/syedayan990/_JAVA_)
-Chapter-wise Java notes and practice code: fundamentals, OOP, collections, exception handling, multithreading and functional programming.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+`Java 21` `Spring AI` `pgvector` `Redis` `React` `Docker`
 
 </td>
 </tr>
 </table>
 
-<!-- Add a new project: copy one <td>...</td> block above and change the name, link, description and badges -->
+### 📂 More Projects
+
+| Project | About | Tech |
+|---|---|---|
+| [HyperDart Hackathon](https://github.com/syedayan990/HyperDart-Full-Stack-Hackathon) | Full-stack app built with a team | Full Stack |
+| [Todo Application](https://github.com/syedayan990/Todo-Application) | Full-stack task manager | React, Node.js, MongoDB |
+| [Airbnb Clone](https://github.com/syedayan990/Airbnb-Clone) | Property listing app with server-rendered pages | Node.js, EJS, MongoDB |
+| [Robotis](https://github.com/syedayan990/Robotis) | Autonomous navigation robotic car | C++ |
+| [DSA](https://github.com/syedayan990/Data-Structure-Algorithms) | Problems and solutions | C++ |
+| [Java Learning](https://github.com/syedayan990/_JAVA_) | Notes and practice code, OOP to multithreading | Java |
 
 <img src="./divider.svg" width="100%" alt="" />
 
-## 📊 GitHub Stats
+## 🛠️ Tech Stack
+
+<div align="center">
+
+| Area | Tools |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,cpp,js,py" alt="Java, C++, JavaScript, Python" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven" alt="Spring, Node.js, Express, Maven" /> |
+| **Data and Messaging** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka" alt="PostgreSQL, MySQL, MongoDB, Redis, Kafka" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux,html,css,tailwind" alt="React, Redux, HTML, CSS, Tailwind" /> |
+| **DevOps and Tools** | <img src="https://skillicons.dev/icons?i=docker,nginx,grafana,git,github,postman,idea,vscode" alt="Docker, NGINX, Grafana, Git, GitHub, Postman, IntelliJ, VS Code" /> |
+
+**AI / LLM:** RAG · Spring AI · MCP · Guardrails · Prompt-Injection Defence
+
+</div>
+
+<img src="./divider.svg" width="100%" alt="" />
+
+## 📊 GitHub Activity
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.shion.dev/api?username=syedayan990&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=syedayan990&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
-<img src="./divider.svg" width="100%" alt="" />
-
-## 📈 Contribution Graph
 
 <p align="center">
   <img width="100%" src="./contributions.svg" alt="Contribution Graph" />
@@ -140,20 +99,8 @@ Chapter-wise Java notes and practice code: fundamentals, OOP, collections, excep
 
 <img src="./divider.svg" width="100%" alt="" />
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-I am always open to meaningful conversations, collaborations and learning opportunities.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/syed-ayan-husain-00a2443a4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/Syed_Ayan_90/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://github.com/syedayan990"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br/><br/>
-
-<i>Thanks for visiting my profile ⭐</i>
+**Let's connect** · [ayanhusain903@gmail.com](mailto:ayanhusain903@gmail.com)
 
 </div>
