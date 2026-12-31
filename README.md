@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I am a final-year **B.Tech (ECE)** student at **JIIT Noida**. I build backend systems in **Java and Spring Boot**, and AI agents with security built in.
+I am **B.Tech (ECE)** student at **JIIT Noida**. I build backend systems in **Java and Spring Boot**, and AI agents with security built in.
 
 - 🔭 **Focus:** Microservices, API gateways, event-driven systems and AI agents
 - 💼 **Experience:** Machine Learning Intern at Uptriks Services Pvt. Ltd.
