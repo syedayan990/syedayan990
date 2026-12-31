@@ -103,9 +103,6 @@ I am a final-year **B.Tech (ECE)** student at **JIIT Noida**. I build backend sy
   <img width="49%" src="https://streak-stats.demolab.com/?user=syedayan990&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="./contributions.svg" alt="Contribution Graph" />
-</p>
 
 <img src="./divider.svg" width="100%" alt="" />
 
