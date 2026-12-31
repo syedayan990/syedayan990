@@ -80,7 +80,17 @@ I am a final-year **B.Tech (ECE)** student at **JIIT Noida**. I build backend sy
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux,html,css,tailwind" alt="React, Redux, HTML, CSS, Tailwind" /> |
 | **DevOps and Tools** | <img src="https://skillicons.dev/icons?i=docker,nginx,grafana,git,github,postman,idea,vscode" alt="Docker, NGINX, Grafana, Git, GitHub, Postman, IntelliJ, VS Code" /> |
 
-**AI / LLM:** RAG · Spring AI · MCP · Guardrails · Prompt-Injection Defence
+### 🤖 AI Agents and Forward Deployed Engineering
+
+![LLMs](https://img.shields.io/badge/LLMs-4F46E5?style=for-the-badge)
+![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Guardrails](https://img.shields.io/badge/Guardrails-DC2626?style=for-the-badge)
+![Prompt-Injection Defence](https://img.shields.io/badge/Prompt--Injection_Defence-B45309?style=for-the-badge)
+![GitHub API](https://img.shields.io/badge/GitHub_API-181717?style=for-the-badge&logo=github&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 </div>
 
